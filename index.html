@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    
+}
+button{
+    height: 40px;
+width: 130px;
+color: white;
+background-color:brown;
+border-radius: 80px;
+border: 2px solid green;
+cursor:pointer;
+font-size: medium;
+}
+.resultbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+    margin-left: 500px;
+    height: 300px;
+    width: 300px;
+}
+body{
+    background-color: burlywood;
+}
+    </style>
+</head>
+<body>
+   
+<div class="button">
+    <button onclick="play()">roll Dice</button>
+    </div>
+    <div class="resultbox">
+        <p id="result"></p>
+    </div>
+     <script src="app.js"></script>
+</body>
+</html>
